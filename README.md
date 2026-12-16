@@ -1,6 +1,7 @@
 # Cisco Packet Tracer Labs
 
 Screen recordings of the Cisco Networking Academy Packet Tracer labs I've completed, organized by school year and course. 
+
 (Note Majority of Sophomore Year Recordings Lost as I didn't start uploading them to the cloud until towards the end of the year)
 
 **Status:** In progress. More recordings are being uploaded from my school device.

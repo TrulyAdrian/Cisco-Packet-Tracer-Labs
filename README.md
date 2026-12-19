@@ -1,8 +1,8 @@
 # Cisco Packet Tracer Labs
 
-Screen recordings of the Cisco Networking Academy Packet Tracer labs I've completed, organized by school year, course, and module. Each lab has a video, and most have a screenshot of the completion screen (click to enlarge).
+Screen recordings of the Cisco Networking Academy Packet Tracer labs I've completed, organized by school year, course, and module. Most labs have a video and a screenshot of the completion screen (click to enlarge).
 
-**Note:** Most of my sophomore year recordings were lost because I didn't start uploading them to the cloud until near the end of the year.
+**Note:** Most of my sophomore year recordings were lost because I didn't start uploading them to the cloud until near the end of the year. I also forgot to record some of my junior year labs, so those are marked "Not recorded" and only have a completion screenshot.
 
 **Status:** In progress. More recordings are being uploaded from my school device.
 
@@ -10,8 +10,8 @@ Screen recordings of the Cisco Networking Academy Packet Tracer labs I've comple
 
 | Course | Module | Labs |
 |---|---|---|
-| SRWE | [Module 1: Basic Device Configuration](#module-1-basic-device-configuration) | 2 |
-| SRWE | [Module 3: VLANs](#module-3-vlans) | 3 |
+| SRWE | [Module 1: Basic Device Configuration](#module-1-basic-device-configuration) | 6 |
+| SRWE | [Module 3: VLANs](#module-3-vlans) | 6 |
 | SRWE | [Module 4: Inter-VLAN Routing](#module-4-inter-vlan-routing) | 5 |
 | SRWE | [Module 6: EtherChannel](#module-6-etherchannel) | 3 |
 | SRWE | [Module 7: DHCPv4](#module-7-dhcpv4) | 2 |
@@ -23,12 +23,19 @@ Screen recordings of the Cisco Networking Academy Packet Tracer labs I've comple
 ### Module 1: Basic Device Configuration
 | Lab | Title | Date | Video | Completion |
 |---|---|---|---|---|
+| 1.1.7 | Basic Switch Configuration (Physical Mode) | Sep 8, 2026 | Not recorded | <a href="screenshots/1.1.7.png"><img src="screenshots/1.1.7.png" width="240" alt="1.1.7 Basic Switch Configuration (Physical Mode) completion screen"></a> |
+| 1.3.6 | Configure SSH | Sep 10, 2026 | Not recorded | <a href="screenshots/1.3.6.png"><img src="screenshots/1.3.6.png" width="240" alt="1.3.6 Configure SSH completion screen"></a> |
+| 1.4.7 | Configure Router Interfaces | Sep 14, 2026 | Not recorded | <a href="screenshots/1.4.7.png"><img src="screenshots/1.4.7.png" width="240" alt="1.4.7 Configure Router Interfaces completion screen"></a> |
 | 1.5.10 | Verify Directly Connected Networks | Sep 15, 2026 | [Watch](https://youtu.be/vz_SJ5tS3sc) | <a href="screenshots/1.5.10.png"><img src="screenshots/1.5.10.png" width="240" alt="1.5.10 Verify Directly Connected Networks completion screen"></a> |
+| 1.6.1 | Implement a Small Network | Sep 16, 2026 | Not recorded | <a href="screenshots/1.6.1.png"><img src="screenshots/1.6.1.png" width="240" alt="1.6.1 Implement a Small Network completion screen"></a> |
 | 1.6.2 | Configure Basic Router Settings | Sep 17, 2026 | [Watch](https://youtu.be/7h_8bQ8v20g) | <a href="screenshots/1.6.2.png"><img src="screenshots/1.6.2.png" width="240" alt="1.6.2 Configure Basic Router Settings completion screen"></a> |
 
 ### Module 3: VLANs
 | Lab | Title | Date | Video | Completion |
 |---|---|---|---|---|
+| 3.1.4 | Who Hears the Broadcast? | Oct 1, 2026 | Not recorded | <a href="screenshots/3.1.4.png"><img src="screenshots/3.1.4.png" width="240" alt="3.1.4 Who Hears the Broadcast? completion screen"></a><br>Completed (not scored) |
+| 3.2.8 | Investigate a VLAN Implementation | Oct 2, 2026 | Not recorded | <a href="screenshots/3.2.8.png"><img src="screenshots/3.2.8.png" width="240" alt="3.2.8 Investigate a VLAN Implementation completion screen"></a><br>Completed (not scored) |
+| 3.3.12 | VLAN Configuration | Oct 5, 2026 | Not recorded | <a href="screenshots/3.3.12.png"><img src="screenshots/3.3.12.png" width="240" alt="3.3.12 VLAN Configuration completion screen"></a> |
 | 3.4.5 | Configure Trunks | Oct 6, 2026 | [Watch](https://youtu.be/8fyQ5KSyL5g) | <a href="screenshots/3.4.5.png"><img src="screenshots/3.4.5.png" width="240" alt="3.4.5 Configure Trunks completion screen"></a> |
 | 3.5.5 | Configure DTP | Oct 8, 2026 | [Watch](https://youtu.be/hLcM31FleOE) | — |
 | 3.6.1 | Implement VLANs and Trunking | Oct 12, 2026 | [Watch](https://youtu.be/1ISFmXVRrMw) | <a href="screenshots/3.6.1.png"><img src="screenshots/3.6.1.png" width="240" alt="3.6.1 Implement VLANs and Trunking completion screen"></a> |
